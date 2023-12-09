@@ -1,0 +1,194 @@
+{
+  "intents": [
+    {
+      "tag": "define_autism",
+      "patterns": [
+        "What is autism?",
+        "Define autism",
+        "Explain autism",
+        "Tell me what autism means",
+        "Describe what autism is"
+      ],
+      "responses": [
+        "Autism Spectrum Disorder (ASD) is a developmental condition characterized by challenges in social interaction, communication, and repetitive behaviors or interests.",
+        "ASD, or Autism Spectrum Disorder, involves unique social interactions and communication styles, often coupled with repetitive behaviors and focused interests.",
+        "Autism is a diverse developmental disorder, presenting a range of challenges in socializing, communicating, and behavior, differing significantly among individuals."
+      ]
+    },
+    {
+      "tag": "repeat_response",
+      "patterns": [
+        "Can you repeat that?",
+        "Repeat please",
+        "I didn't catch that, say it again",
+        "What did you say?"
+      ],
+      "responses": [
+        "Certainly, here's the information again:",
+        "Of course, I'll repeat that for you:",
+        "Sure, let me go over that once more:",
+        "Absolutely, here's a repeat of what I said:"
+      ]
+    },
+    {
+      "tag": "symptoms_of_autism",
+      "patterns": [
+        "Tell me about the symptoms of autism",
+        "What are the symptoms of autism?",
+        "How can I identify autism symptoms?",
+        "Signs of someone having autism",
+        "What are common autism behaviors?"
+      ],
+      "responses": [
+        "Symptoms of autism often include difficulties in social interaction, communication challenges, and repetitive behaviors.",
+        "Individuals with autism may show signs like social engagement difficulties, communication hurdles, and repetitive actions.",
+        "Common autism symptoms encompass challenges with socializing, communicating, and a tendency towards repetitive behaviors and routines."
+      ]
+    },
+    {
+      "tag": "causes_of_autism",
+      "patterns": [
+        "What causes autism",
+        "How does one develop autism?",
+        "Reasons behind autism",
+        "What leads to autism?",
+        "Causes for autism in children"
+      ],
+      "responses": [
+        "The causes of autism are complex, involving genetic and environmental factors. It's a multifaceted condition with no single known cause.",
+        "Autism's origins are not fully understood, but it's believed to be influenced by a combination of genetic and environmental elements.",
+        "While the exact causes of autism are unclear, research points to a mix of genetic and environmental factors playing a role."
+      ]
+    },
+    {
+      "tag": "supporting_autism",
+      "patterns": [
+        "How can I support someone with autism?",
+        "What can I do to help someone with autism?",
+        "Advice for assisting someone with autism",
+        "Guidance on being there for an autistic person",
+        "Tips on supporting autistic individuals",
+        "Ways to help people with autism",
+        "Support strategies for autism"
+      ],
+      "responses": [
+        "Supporting someone with autism involves understanding their unique needs, creating structured environments, and maintaining clear communication.",
+        "To support an individual with autism, it's crucial to tailor your approach to their specific challenges and strengths, ensuring a supportive and inclusive setting.",
+        "Providing support to a person with autism includes creating a predictable environment, using clear communication, and respecting their unique preferences and needs."
+      ]
+    },
+    {
+      "tag": "resources_for_autism",
+      "patterns": [
+        "What resources are available for families with autistic people",
+        "Where can I find support for autism?",
+        "Autism support resources",
+        "Help and support for autism",
+        "Resources for autism care"
+      ],
+      "responses": [
+        "A variety of resources are available for autism support, including local support groups, educational materials, and organizations like Autism Speaks.",
+        "There are many resources for autism care, including community support groups, online forums, and organizations dedicated to autism education and therapy.",
+        "For autism support, consider exploring resources such as Autism Speaks, local groups, and online platforms offering educational and therapeutic guidance."
+      ]
+    },
+    {
+      "tag": "specific_actions",
+      "patterns": [
+        "What specific actions can I take to help someone with autism?",
+        "Give me actionable steps to assist an autistic person",
+        "I want to make a difference, what should I do?",
+        "How can I support an autistic child?",
+        "Ways to help a family member with autism"
+      ],
+      "responses": [
+        "To support someone with autism, consider creating structured environments, using clear communication, and engaging in activities that match their interests.",
+        "Helping someone with autism can involve providing sensory-friendly tools, establishing consistent routines, and ensuring clear and direct communication.",
+        "Supporting an autistic individual often requires patience, structured routines, clear communication, and activities aligned with their interests and strengths."
+      ]
+    },
+    {
+      "tag": "routine_change_advice",
+      "patterns": [
+        "How do I help a child with autism adjust to a new routine?",
+        "Tips for helping autistic children with routine changes",
+        "Strategies for sudden schedule changes for a student with autism"
+      ],
+      "responses": [
+        "Assisting a child with autism in adjusting to new routines involves gradual introductions, using visual schedules, and maintaining consistent communication.",
+        "Introduce new routines slowly, use visual aids like schedules to illustrate changes, and communicate clearly to help children with autism adapt.",
+        "For adapting to new routines, use visual tools to outline changes, introduce adjustments gradually, and communicate in a clear, consistent manner."
+      ]
+    },
+    {
+      "tag": "sensory_sensitivity_handling",
+      "patterns": [
+        "How to deal with sensory overload in autistic children?",
+        "Managing sensory sensitivity in the classroom",
+        "Strategies for children with autism who are sensitive to noise"
+      ],
+      "responses": [
+        "To manage sensory sensitivities, create calming environments, use sensory aids like noise-cancelling headphones, and be mindful of potential triggers.",
+        "For sensory overload, provide a quiet and soothing space, offer sensory tools, and reduce exposure to overwhelming stimuli.",
+        "Handling sensory sensitivities involves creating low-stimulus environments, using tools like fidget toys or headphones, and understanding the child's specific triggers."
+      ]
+    },
+    {
+      "tag": "social_interaction_support",
+      "patterns": [
+        "How can I improve social skills in an autistic child?",
+        "Supporting an autistic child with social interactions",
+        "Teaching social cues to children with autism"
+      ],
+      "responses": [
+        "Improving social skills can be achieved through structured social skill training, positive reinforcement, and creating opportunities for safe social interactions.",
+        "To support social skills, use role-playing exercises, teach social cues explicitly, and provide opportunities for guided social interaction.",
+        "Enhance social interaction by facilitating structured social activities, teaching social cues clearly, and using peer-mediated approaches."
+      ]
+    },
+    {
+      "tag": "web_search_query",
+      "patterns": [
+        "Find online resources for autism",
+        "Search for ways to help autistic children relax",
+        "Look up autism-friendly activities",
+        "Search online for autism therapy options",
+        "Find information on autism support groups",
+        "What are the best tools to calm an autistic child?",
+        "How to create an autism-friendly learning environment?",
+        "What are effective communication techniques for autism?"
+      ],
+      "responses": [
+        "Let me search the web for that information..."
+      ],
+      "entities": []
+    },
+    {
+      "tag": "student_specific_query",
+      "patterns": [
+        "What can I do for [StudentName] who seems anxious?",
+        "How to help [StudentName] during class activities?",
+        "Strategies to help [StudentName] with social interactions?"
+      ],
+      "responses": [
+        "Understanding each student's unique needs is key. For students who seem anxious, providing a calm and predictable environment can help.",
+        "Incorporate activities that align with the student's interests and allow for gradual social interaction.",
+        "For students struggling with social interactions, consider peer-mediated strategies and explicit teaching of social cues."
+      ]
+    },
+    {
+      "tag": "classroom_adaptation_for_autism",
+      "patterns": [
+        "How to adapt my classroom for autistic students?",
+        "Classroom strategies for children with autism",
+        "Best practices for teaching autistic children"
+      ],
+      "responses": [
+        "Creating a structured environment and using visual schedules can greatly help autistic students in the classroom.",
+        "Consider incorporating sensory-friendly materials and areas in the classroom. Clear, consistent communication is key.",
+        "Engaging in activities that align with their interests, like puzzles or math games, can be beneficial for autistic students."
+      ]
+    }
+  ]
+}
+
